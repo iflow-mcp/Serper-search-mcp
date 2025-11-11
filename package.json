@@ -1,8 +1,7 @@
 {
-  "name": "serper-search-server",
+  "name": "@iflow-mcp/serper-search-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
     "serper-search-server": "./build/index.js"
